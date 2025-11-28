@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+websockets
+python-multipart
+requests
+redis
+openai
+kokoro-onnx
+soundfile
+numpy
+python-dotenv
